@@ -1,4 +1,4 @@
-## OTA Upgrade Guides
+### OTA Upgrade Guides
 
 Magisk does not modify read-only partitions by default, which makes applying official OTAs much simpler. **OTA updates are only supported on devices with A/B partitions (Seamless System Updates).** On A/B devices, the OTA is installed to the inactive slot while the system is running, allowing the Magisk app to install Magisk onto the updated partitions and preserve root across the update. The exact workflow in this document is only tested on Pixel devices, as procedures for other devices may vary.
 
